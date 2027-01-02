@@ -2,7 +2,7 @@
 // Yahoo Finance: børsverdi, kurs, P/E (TTM), EV/EBITDA (TTM), utbytte %, 52-ukers avkastning %,
 // ytd = ukentlig kursutvikling i år (% fra første handelsuke).
 // Wikidata: stiftelsesår (founded). Logoer: Google favicon-tjeneste. null = ikke meningsfullt / mangler.
-window.MARKET_META = { source: "Yahoo Finance", date: "2027-01-01" };
+window.MARKET_META = { source: "Yahoo Finance", date: "2027-01-02" };
 window.MARKET_DATA = {
   "FTF001248": {"mcapBNOK": 932.75, "priceNOK": 395.1, "pe": 7.9, "evEbitda": 2.0, "div": 4.0, "ret1y": 64, "peNote": null, "evNote": null, "yahoo": "EQNR.OL", "founded": 1972, "logo": true, "website": "https://www.equinor.com", "ytd": null},
   "FTF001204": {"mcapBNOK": 455.19, "priceNOK": 321.8, "pe": 11.9, "evEbitda": null, "div": 5.6, "ret1y": 14, "peNote": null, "evNote": "fin", "yahoo": "DNB.OL", "founded": 1822, "logo": true, "website": "https://www.dnb.no", "ytd": null},
@@ -73,7 +73,7 @@ window.MARKET_DATA = {
   "FTF001310": {"mcapBNOK": 107.27, "priceNOK": 108.12, "pe": 18.7, "evEbitda": 9.8, "div": 1.5, "ret1y": 78, "peNote": null, "evNote": null, "yahoo": "HLUN-B.CO", "founded": 1915, "logo": true, "website": "https://www.lundbeck.com", "ytd": null},
   "FTF001249": {"mcapBNOK": 344.28, "priceNOK": 106.5, "pe": 19.5, "evEbitda": 9.5, "div": 2.6, "ret1y": 28, "peNote": null, "evNote": null, "yahoo": "ERIC-B.ST", "founded": 1876, "logo": true, "website": "https://www.ericsson.com", "ytd": null},
   "FTF001775": {"mcapBNOK": 119.28, "priceNOK": 226.2, "pe": 16.7, "evEbitda": 11.1, "div": 7.0, "ret1y": -15, "peNote": null, "evNote": null, "yahoo": "UPM.HE", "founded": 1996, "logo": true, "website": "https://upm.com", "ytd": null},
-  "FTF001854": {"mcapBNOK": 21.43, "priceNOK": 99.8, "pe": 41.4, "evEbitda": 9.3, "div": 1.8, "ret1y": -12, "peNote": null, "evNote": null, "yahoo": "SWON.OL", "founded": 1985, "logo": true, "website": "https://www.softwareone.com", "ytd": null},
+  "FTF001854": {"mcapBNOK": 21.43, "priceNOK": 99.8, "pe": 41.3, "evEbitda": 9.2, "div": 1.8, "ret1y": -12, "peNote": null, "evNote": null, "yahoo": "SWON.OL", "founded": 1985, "logo": true, "website": "https://www.softwareone.com", "ytd": null},
   "FTF001620": {"mcapBNOK": 383.32, "priceNOK": 197.18, "pe": 13.4, "evEbitda": null, "div": 4.1, "ret1y": 6, "peNote": null, "evNote": "fin", "yahoo": "SEB-A.ST", "founded": 1856, "logo": true, "website": "https://sebgroup.com", "ytd": null},
   "FTF001075": {"mcapBNOK": 33.72, "priceNOK": 130.04, "pe": 38.0, "evEbitda": 24.7, "div": 0.6, "ret1y": 7, "peNote": null, "evNote": null, "yahoo": "AMBU-B.CO", "founded": 1937, "logo": true, "website": "https://www.ambu.com", "ytd": null},
   "FTF001597": {"mcapBNOK": 9.34, "priceNOK": 49.1, "pe": 17.5, "evEbitda": 39.5, "div": 2.9, "ret1y": 23, "peNote": null, "evNote": null, "yahoo": "SATS.OL", "founded": 1995, "logo": true, "website": "https://satsgroup.com", "ytd": null},
@@ -315,7 +315,7 @@ window.MARKET_DATA = {
   "FTF001995": {"mcapBNOK": 3.11, "priceNOK": 54.97, "pe": 9.9, "evEbitda": 3.2, "div": 0.0, "ret1y": -48, "peNote": null, "evNote": null, "yahoo": "BETCO.ST", "founded": 2004, "logo": true, "website": "https://bettercollective.com", "ytd": null},
   "FTF001337": {"mcapBNOK": 4.33, "priceNOK": 13.01, "pe": null, "evEbitda": 15.4, "div": 0.0, "ret1y": 66, "peNote": "neg", "evNote": null, "yahoo": "HEX.OL", "founded": 2000, "logo": true, "website": "https://www.hexagongroup.com", "ytd": [0.0, 7.3, 15.6, 11.5, 3.9, 7.1, 8.9, 12.7, 10.1, 12.0, 18.6, 27.5, 21.4, 35.4, 37.2, 36.7, 44.3, 47.4, 27.1, 43.3, 30.6, 28.4, 20.0, 12.0, 15.8, 11.3, 13.9, 23.0, 31.5, 37.5, 45.8, 84.0, 93.6, 82.9, 80.0, 78.5, 69.8, 68.2, 66.1, 65.2, 70.0, 61.0, 51.1, 49.0, 57.3, 66.9, 52.7, 52.3, 62.6, 62.6, 70.8, 70.5], "stale": true},
   "FTF002018": {"mcapBNOK": 6.25, "priceNOK": 140.24, "pe": 5.4, "evEbitda": null, "div": 5.0, "ret1y": 26, "peNote": null, "evNote": "fin", "yahoo": "ORES.ST", "founded": 1890, "logo": true, "website": "https://oresund.se", "ytd": null},
-  "FTF002050": {"mcapBNOK": 0.86, "priceNOK": 2.52, "pe": 7.1, "evEbitda": null, "div": 0.0, "ret1y": -6, "peNote": null, "evNote": null, "yahoo": "SOSI1.HE", "founded": 1983, "logo": true, "website": "https://www.silver.fi", "ytd": null},
+  "FTF002050": {"mcapBNOK": 0.86, "priceNOK": 2.52, "pe": 7.0, "evEbitda": null, "div": 0.0, "ret1y": -6, "peNote": null, "evNote": null, "yahoo": "SOSI1.HE", "founded": 1983, "logo": true, "website": "https://www.silver.fi", "ytd": null},
   "FTF002029": {"mcapBNOK": 3.87, "priceNOK": 502.08, "pe": 18.1, "evEbitda": 5.1, "div": 2.8, "ret1y": -32, "peNote": null, "evNote": null, "yahoo": "MTHH.CO", "founded": 1918, "logo": true, "website": "https://mthh.dk", "ytd": null},
   "FTF002026": {"mcapBNOK": 1.6, "priceNOK": 16.06, "pe": null, "evEbitda": null, "div": 0.0, "ret1y": 11, "peNote": "neg", "evNote": "neg", "yahoo": "MDATA.OL", "founded": 2026, "logo": true, "website": "https://magnoradc.com", "ytd": null},
   "FTF001948": {"mcapBNOK": 3.05, "priceNOK": 1.06, "pe": 15.1, "evEbitda": 8.5, "div": 0.0, "ret1y": -26, "peNote": null, "evNote": null, "yahoo": "BERA.IC", "founded": 1913, "logo": true, "website": "https://berahf.is", "ytd": null},
